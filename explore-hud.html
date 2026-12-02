@@ -1,0 +1,161 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<style type="text/css">
+@import url("http://nyteowldave.github.io/owl/owl.css");
+
+.description { text-align : center; }
+</style>
+<meta name="generator" content="ReText 7.2.3">
+<title>explore-hud</title>
+<style type="text/css">
+</style>
+</head>
+<body>
+<style>
+@import url("http://dave-tower/arwen/theme/arwen.css");
+</style>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<h1>File System</h1>
+<hr>
+<blockquote>
+<p><a href="./">Explore</a>
+<a href="./tree.php">Tree</a>
+<a href="file:///home/dave/Mount/ARWEN/">Arwen</a>
+<a href="file:///home/dave/Mount/WWW/">WWW</a>
+<a href="file:///home/dave/Mount/">Mount</a>
+<a href="file:///home/dave/">Dave</a></p>
+</blockquote>
+<hr>
+<h1>Some Faves</h1>
+<blockquote>
+<p><a href="https://www.colorzilla.com/gradient-editor/">ColorZilla</a>
+<a href="https://docs.google.com">Concepts</a>
+<a href="https://sites.google.com/view/ncs-arwen">Arwen</a>
+<a href="https://app.raindrop.io/my/-1">Raindrop</a>
+<a href="https://nyteowldave.github.io/">Morpheus</a>
+<a href="http://dave-omega/books/tree.php">Books Warehouse</a></p>
+</blockquote>
+<hr>
+<h1>Reference</h1>
+<blockquote>
+<p><a href="https://developer.mozilla.org/en-US/docs/Web/API">MDN</a>
+<a href="https://javascript.info/">JS</a>
+<a href="https://www.php.net/docs.php">PHP</a>
+<a href="https://sqliteonline.com/">SQL</a>
+<a href="https://nodejs.org/docs/latest/api/">Node</a>
+<a href="https://en.wikipedia.org/wiki/Portal:Computer_programming">Wiki</a>
+<a href="https://read.amazon.com/kindle-library">Kindle</a></p>
+</blockquote>
+<hr>
+<h1>Search Engine</h1>
+<blockquote>
+<p><a href="https://www.google.com">Google</a>
+<a href="https://bing.com">Bing</a>
+<a href="https://search.brave.com/">Brave</a>
+<a href="https://search.yahoo.com/">Yahoo</a>
+<a href="https://www.startpage.com/">Start Page</a>
+<a href="https://duckduckgo.com/">Duck-Duck Go</a></p>
+</blockquote>
+<hr>
+<h1>Chat Bots</h1>
+<blockquote>
+<p><a href="https://gemini.google.com">Gemini</a>
+<a href="https://copilot.com/">Copilot</a>
+<a href="https://claude.ai">Claude</a>
+<a href="https://chatgpt.com/">ChatGPT</a>
+<a href="https://www.perplexity.ai/">Perplexity</a>
+<a href="https://sites.google.com/view/johnny-five">Johnny 5</a></p>
+</blockquote>
+<hr>
+<h1>New Arrivals</h1>
+<hr>
+<blockquote>
+<p><a href="http://tiny.cc/mccloud">McCloud</a>
+<a href="http://tiny.cc/qb-ally-concept">Q Basically</a>
+<a href="https://www.idrive.com/idrive/sync/Robo-Docs/">Robo-Docs</a></p>
+</blockquote>
+<hr>
+<h1>Hint</h1>
+<ul>
+<li>Run <code>std_init()</code> to setup components</li>
+</ul>
+<hr>
+<fieldset>
+<legend> <h2> Gadget Sections </h2> </legend>
+<section id="editor_section"></section>
+<section id="viewer_section"></section>
+<section id="article_section"></section>
+<section id="table_section"></section>
+<section id="list_section"></section>
+<section id="droplist_section"></section>
+<section id="bookmark_section"></section>
+<section id="photo_section"></section>
+<section id="canvas_section"></section>
+</fieldset>
+
+<hr>
+<fieldset>
+<legend> <h2> Office Section </h2> </legend>
+<section id="office_section"></section>
+</fieldset>
+
+<hr>
+<fieldset>
+<legend> <h2> Accounts Section </h2> </legend>
+<section id="accounts_section"></section>
+</fieldset>
+
+<hr>
+<fieldset>
+<legend> <h2> Navigation Section </h2> </legend>
+<section id="navtools_section"></section>
+</fieldset>
+
+<hr>
+<script>
+; mem =( o )=> Object.keys( o || window ).sort()
+; iwm = mem()
+</script>
+
+<script>
+; doc = ( document )
+; doc . title = ( "Explore" )
+</script>
+
+<script>
+; gid =( i )=> ( doc . getElementById( i ) )
+; elx =( t )=> ( doc . createElement ( t ) )
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script src="https://nyteowldave.github.io/owl/owl.js"></script>
+<script src="https://nyteowldave.github.io/owl/owl-basics.js"></script>
+<script src="https://nyteowldave.github.io/owl/visit-ultra.js"></script>
+<script src="https://nyteowldave.github.io/owl/enhance-hud.js"></script>
+<script src="https://nyteowldave.github.io/std/api/install.js"></script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<script>
+function std_init() {
+    try {
+        init_basics();
+        install( 'hud' );
+        install( 'hud-button' );
+        enhance_hud . timed();
+    } catch ( e ) {
+        alert ( e );
+        throw ( e );
+    }
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+</body>
+</html>
