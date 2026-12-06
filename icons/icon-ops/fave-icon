@@ -1,0 +1,13 @@
+#!/bin/bash
+
+i="$1";
+
+assist() {
+    echo "Please provide the filename of the source image";
+    exit 1;
+}
+
+[ -z "$i" ] && assist;
+
+ffmpeg -i "$1" "fave.ico";
+

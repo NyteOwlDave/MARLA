@@ -1,0 +1,78 @@
+<style>
+form { text-align : center; }
+</style>
+
+<form class="post-form" id="json-post-form" action="marla-server.php" method="post">
+    <label for="json-input">JSON Payload (max 100 KB)</label>
+<hr>
+    <textarea id="json-input" name="json_content" required></textarea>
+<hr>
+    <button type="submit">Send</button>
+<hr>
+    <pre class="post-response" id="response-box" hidden></pre>
+</form>
+
+<script>
+; doc = document
+; dig =( i )=> ( doc . getElementById( i ) )
+</script>
+
+<script>
+const form = dig( 'json-post-form' );
+const responseBox = dig( 'response-box' );
+</script>
+
+<script>
+form . addEventListener( 'submit', send_post );
+</script>
+
+<script>
+function params( form ) {
+    const data = new FormData( form );
+    const params = ( new URLSearchParams( data ) );
+    return ( params );
+}
+</script>
+
+<script>
+async function send( form, body ) {
+    const url = ( form . action );
+    const options = {
+        method : form . method ,
+        body
+    };
+    return await fetch( url, options );
+}
+</script>
+
+<script>
+async function send_post( event ) {
+
+    event . preventDefault();
+
+    responseBox . hidden      = false;
+    responseBox . textContent = "Sending ...";
+
+    try {
+        const body = params( form );
+        const res  = await send( form, body );
+        const data = await res . json();
+        responseBox . innerText = jst( data )
+    } catch ( e ) {
+        const error = (
+             ( e instanceof Error )
+          ?  ( e . message )
+          :  ( "Request failed" )
+        );
+        const res = {
+            status   : 'error'
+          , filename : null
+          , error
+        };
+        responseBox . innerText = jst( res );
+    }
+
+}
+
+</script>
+
