@@ -1,0 +1,148 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<style type="text/css">
+@import url("https://nyteowldave.github.io/owl/owl.css");
+
+.description { text-align : center; }
+</style>
+<meta name="generator" content="ReText 7.2.3">
+<title>marla-client-v1p1</title>
+<style type="text/css">
+</style>
+</head>
+<body>
+<!DOCTYPE html>
+<p><html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marla 1.1</title>
+  <link rel="icon" href="favicon.ico" />
+<br>
+<style>
+@import url("https://nyteowldave.neocities.org/style.css");
+  </style></p>
+<style>
+    * {
+      box-sizing: border-box;
+    }
+
+    [spaced] { margin-top : 1px; }
+
+    body {
+      margin: 0;
+      margin-bottom : 42vh;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+    }
+
+    .post-form {
+      width: 100%;
+      max-width: 36rem;
+      padding: 1.5rem;
+      border: 1px solid currentColor;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .post-form textarea {
+      width: 100%;
+      min-height: 14rem;
+      resize: vertical;
+      padding: 0.75rem;
+    }
+
+    .post-form button {
+      align-self: flex-end;
+      padding: 0.5rem 1.25rem;
+      cursor: pointer;
+    }
+
+    .post-response {
+      margin: 0;
+      padding: 0.75rem;
+      border: 1px solid currentColor;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+  </style>
+<p></head></p>
+<body>
+  <h1 id="_T_"> Marla </h1>
+  <form class="post-form" id="json-post-form" action="marla-server.php" method="post">
+    <label for="json-input">JSON Payload (max 100 KB)</label>
+    <textarea id="json-input" name="json_content" required placeholder='{"title": "Hello"}'></textarea>
+    <button type="submit">Save Post</button>
+    <pre class="post-response" id="response-box" hidden></pre>
+  </form>
+
+<div center spaced>
+  <a target="_BLANK" href="./marla-download.js">Download Peach</a>
+  <a target="_BLANK" href="./caspar-places.js">Caspar Peach</a>
+  <a target="_BLANK" href="./posts/post.list">Post List</a>
+  <a target="_BLANK" href="./posts/posts.jsom">Post JSOM</a>
+  <a target="_BLANK" href="./marla-post-mgr.html">Post Manager</a>
+</div>
+
+<div center spaced>
+  <a target="_BLANK" title="HUD" href="./explore-hud.html" title="Tower Edition">
+   <img width="100" src="./favicon.ico" alt="Marla Icon"/>
+  </a>
+</div>
+
+<div center spaced>
+  <a target="_BLANK" href="http://tiny.cc/marla-concept"> Concept </a>
+  <a target="_BLANK" href="https://github.com/NyteOwlDave/MARLA" title="NyteOwlDave @ GitHub">Repository</a>
+  <a target="_BLANK" href="http://dave-tower/arwen/arwen-intro.html" title="Tower Edition">Arwen</a>
+</div>
+
+
+  <script>
+    ; doc = ( document )
+    ; _T_ . textContent = ( doc . title )
+  </script>
+
+  <script>
+    const form = document.getElementById('json-post-form');
+    const responseBox = document.getElementById('response-box');
+  </script>
+
+  <script>
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      responseBox.hidden = false;
+      responseBox.textContent = 'Saving...';
+
+      try {
+        const body = new URLSearchParams(new FormData(form));
+        const res = await fetch(form.action, {
+          method: form.method,
+          body,
+        });
+        const data = await res.json();
+        responseBox.textContent = JSON.stringify(data, null, 2);
+      } catch (err) {
+        responseBox.textContent = JSON.stringify({
+          status: 'error',
+          filename: null,
+          error: err instanceof Error ? err.message : 'Request failed',
+        }, null, 2);
+      }
+    });
+  </script>
+  <script>
+    responseBox.addEventListener( "dblclick", (e)=> {
+      responseBox.hidden = true;
+    } );
+  </script>
+  <script src="https://nyteowldave.github.io/owl/notes/SysOps/std-app.js"></script>
+</body>
+<p></html></p>
+
+</body>
+</html>
