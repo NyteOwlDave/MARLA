@@ -37,8 +37,32 @@ side, in preparation for later requests from the client.
 # Download
 
 <div center>
-  <img src="download.png" onclick="download(event)" />
+  <img src="downloads.png" onclick="download(event)" />
 </div>
 
 ----------------------------------------------------------------
+
+<script>
+; doc ( document )
+; doc . title = "JSON to Markdown Converter"
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~`-->
+
+<script>
+function incomplete( s ) {
+    alert( "Incomplete : " + s );
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~`-->
+
+<script>
+function download( event ) {
+    incomplete( "download()" );
+}
+</script>
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~`-->
+
 
