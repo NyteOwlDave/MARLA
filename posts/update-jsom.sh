@@ -35,7 +35,7 @@ begin() {
 
 main() {
 	begin;
-	ls | grep json$ | jsom;
+	ls | grep 'json$' | jsom;
 	echo
 }
 

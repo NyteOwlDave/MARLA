@@ -3,6 +3,15 @@
 ----------------------------------------------------------------
 
 {
+  "what"  : "TREEBEARD Volume"
+, "when"  : "2026-DEV-06"
+, "where" : "dave-owl"
+}
+
+
+----------------------------------------------------------------
+
+{
   "when" : "2026-DEC-06"
 , "what" : "Create Omega Version for Marla"
 }
@@ -33,6 +42,14 @@
 
 ----------------------------------------------------------------
 
+# Legacy In-Progress
+[ ] PWA ~ I-Drive
+[ ] PWA ~ ICED
+[ ] PWA ~ Chad
+[ ] Wallpaper ~ Starfield 2
+
+----------------------------------------------------------------
+
 Now is the time to party!
 
 
@@ -46,11 +63,66 @@ Now is the time to party!
 
 ----------------------------------------------------------------
 
++ Short URL Chat ~ Google AI
++ https://share.google/aimode/Pe91KO7jhPvuHaqVr
+
+----------------------------------------------------------------
+
 {
 "What":"WAREHOUSE Removable",
 "Where":"Tower",
 "When":"2026-DEC-02",
 "Status":"In Progress"
+}
+
+----------------------------------------------------------------
+
++ Short URL Chat ~ Google AI
+@ https://share.google/aimode/Pe91KO7jhPvuHaqVr
+
+----------------------------------------------------------------
+
+# Activities ~ 2026-DEC-15
+
+## FireFox
+- http://dave-tower/app/treebeard/Test/tree-test-01.html
+- http://dave-tower/app/marla/marla-client-v1p1.html
+- https://www.idrive.com/idrive/sync/Robo-Docs/Tower/
+- http://dave-tower/app/marla/marla-post-mgr.html
+- https://emojigraph.org/copy-keyboard/
+- https://voice.google.com/u/0/messages?itemId=t.%2B13379989226
+- http://dave-omega/applet/robotron/robotype-v1p3.html
+- http://dave-tower/art/shotz/robodoc/
+- http://dave-omega/app/jarvis/toolkit/ncs/venus/venus-v1p5.html
+
+## Chromium
+- http://dave-omega/app/jarvis/toolkit/ncs/venus/venus-v1p5.html
+- http://dave-omega/app/chatter/chatter.html
+- http://dave-legacy/app/hysteresis/pen.html?key=venus-notes.json
+- 
+
+## Chromium Snek
+- Legacy Server
+- Tower Client
+- master-store-key-snek.json
+- venus-notes.json
+
+## Recent Decals
+- 🪓 🗑️ ⬆️ ⬇️ 🔃
+- ⏮️ ⏪ ⏺️ ⏩ ⏭️
+
+
+----------------------------------------------------------------
+
+{
+  "title" : "Standard App Version"
+, "project" : "Morpheus Owl"
+, "version" : "2.0"
+, "revision" : "0.0"
+, "updated" : "2026-DEC-02"
+, "published" : "2026-DEC-02"
+, "workstation" : "dave-omega"
+, "comment" : "Marla's Copy was Edited"
 }
 
 ----------------------------------------------------------------
